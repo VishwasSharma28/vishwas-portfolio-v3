@@ -1,0 +1,17 @@
+{
+  "profile": { "name": "Vishwas Sharma", "handle": "VishwasSharma28", "location": "Udupi, Karnataka", "role": "Idea Hoarder", "focus": ["AI / ML", "Backend", "Open Source"], "bio": "Jack of all trades, master of none, but often better than the master of one.", "email": "v2802sharma@gmail.com" },
+  "socials": [
+    { "name": "GitHub", "url": "https://github.com/VishwasSharma28" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/vishwassharma28" },
+    { "name": "Instagram", "url": "https://www.instagram.com/vishwas_sharma28/" },
+    { "name": "X", "url": "https://x.com/VishwasSharma28" }
+  ],
+  "projects": [
+    { "name": "FERRET", "language": "Go", "description": "Fast Exploration and Retrieval of Relevant Entities & Text", "repo": "https://github.com/VishwasSharma28/FERRET", "live": "", "published": true },
+    { "name": "goa-rag", "language": "Python", "description": "RAG project (no description on GitHub)", "repo": "https://github.com/VishwasSharma28/goa-rag", "live": "", "published": true },
+    { "name": "TeamTryhardsPhantomProof", "language": "JavaScript", "description": "Phantomproof AI", "repo": "https://github.com/VishwasSharma28/TeamTryhardsPhantomProof", "live": "", "published": true },
+    { "name": "BlockScript", "language": "", "description": "Minecraft's compiler to build redstone projects", "repo": "https://github.com/VishwasSharma28/BlockScript", "live": "", "published": true },
+    { "name": "Certiflow", "language": "TypeScript", "description": "Fork · event certificate workflows with QR verification", "repo": "https://github.com/VishwasSharma28/Certiflow", "live": "", "published": true },
+    { "name": "FLCut", "language": "TypeScript", "description": "No description on GitHub", "repo": "https://github.com/VishwasSharma28/FLCut", "live": "", "published": true }
+  ]
+}

@@ -1,0 +1,17 @@
+import { JSDOM } from 'jsdom';
+export const dom = new JSDOM('<!doctype html><div id="root"></div>', { url: 'http://localhost/', pretendToBeVisual: true });
+(dom.window.document as any).oninput = null;
+const g = globalThis as any; g.window = dom.window; g.document = dom.window.document; g.HTMLElement = dom.window.HTMLElement; g.Node = dom.window.Node; g.localStorage = dom.window.localStorage; g.sessionStorage = dom.window.sessionStorage; g.screen = dom.window.screen; g.requestAnimationFrame = (f: any) => setTimeout(f, 0); g.IS_REACT_ACT_ENVIRONMENT = true;
+g.matchMedia = () => ({ matches: false, addEventListener() {}, removeEventListener() {} }); dom.window.matchMedia = g.matchMedia; g.confirm = () => true; dom.window.confirm = g.confirm; g.getComputedStyle = dom.window.getComputedStyle; g.MouseEvent = dom.window.MouseEvent; g.KeyboardEvent = dom.window.KeyboardEvent; g.Event = dom.window.Event;
+g.innerWidth = 1280; g.innerHeight = 800; g.addEventListener = dom.window.addEventListener.bind(dom.window); g.removeEventListener = dom.window.removeEventListener.bind(dom.window); g.devicePixelRatio = 1; g.setTimeout = setTimeout;
+export const calls: string[] = [];
+g.fetch = async (url: string, init?: any) => { calls.push((init?.method ?? 'GET') + ' ' + url);
+  if (url.startsWith('/api/files?')) return { ok: true, json: async () => ({ path: '/', folders: [{ id: 'f1', name: 'projects', path: '/projects' }], files: [{ id: 'v1', name: 'demo.mp4', path: '/demo.mp4', url: 'u/demo.mp4', thumbnail: '', size: 1000, type: 'non-image', mime: 'video/mp4' }] }) };
+  if (url.includes('face.txt')) return { ok: true, text: async () => '@@##\n####' }; return { ok: true, json: async () => ({ ok: true }), text: async () => '' }; };
+(dom.window.HTMLElement.prototype as any).scrollIntoView = function () {};
+(dom.window.HTMLCanvasElement.prototype as any).getContext = () => new Proxy({}, { get: (_t, k) => (k === 'measureText' ? () => ({ width: 0 }) : () => undefined), set: () => true });
+const base = g.fetch; g.fetch = async (url: string, init?: any) => { if (url.startsWith('/api/admin/analytics')) { calls.push((init?.method ?? 'GET') + ' ' + url); return { ok: true, json: async () => ({ days: 30, config: { domain: '', enabled: true }, totals: { visitors: 4, sessions: 5, returning: 1, avg_seconds: 75, active_now: 1 }, sources: [{ source: 'google', medium: 'organic', sessions: 3, visitors: 2 }], daily: [{ day: '2026-12-15', sessions: 5, visitors: 4 }], recent: [], links: [{ code: 'abc1234', label: 'LinkedIn bio', source: 'linkedin', medium: 'social', campaign: '', sessions: 2, visitors: 2 }], devices: [{ name: 'desktop', sessions: 4, visitors: 3 }], browsers: [], os: [], in_app: [{ name: 'instagram', sessions: 1, visitors: 1 }], countries: [], referrers: [], apps: [{ name: 'terminal', count: 2, visitors: 1 }], projects: [], outbound: [], games: [] }) }; } return base(url, init); };
+g.cancelAnimationFrame = (id: any) => clearTimeout(id);
+g.location = dom.window.location;
+g.ResizeObserver = class { observe() {} disconnect() {} unobserve() {} };
+g.Path2D = class { moveTo() {} lineTo() {} closePath() {} };

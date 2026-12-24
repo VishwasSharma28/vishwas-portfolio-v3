@@ -1,0 +1,12 @@
+C:\Users\v2802\Desktop\vishwas-portfolio-v3\backend\..\target-zip-check\debug\deps\crc-f3c90361a3980725.d: C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\lib.rs C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\crc128.rs C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\crc16.rs C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\crc32.rs C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\crc64.rs C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\crc8.rs C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\table.rs C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\util.rs
+
+C:\Users\v2802\Desktop\vishwas-portfolio-v3\backend\..\target-zip-check\debug\deps\libcrc-f3c90361a3980725.rmeta: C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\lib.rs C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\crc128.rs C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\crc16.rs C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\crc32.rs C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\crc64.rs C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\crc8.rs C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\table.rs C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\util.rs
+
+C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\lib.rs:
+C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\crc128.rs:
+C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\crc16.rs:
+C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\crc32.rs:
+C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\crc64.rs:
+C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\crc8.rs:
+C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\table.rs:
+C:\Users\v2802\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\crc-3.3.0\src\util.rs:
